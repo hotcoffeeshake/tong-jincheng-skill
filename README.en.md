@@ -20,12 +20,9 @@
 
 ---
 
-<table>
-<tr>
-<td width="30%"><img src="assets/dubtap/screen-01.png" alt="Dubtap: double-tap the back of your iPhone to get 3 replies"></td>
-<td>
-
 ### 📱 New: the English iPhone app is coming
+
+<img src="assets/dubtap/dubtap-double-tap.gif" width="100%" alt="Dubtap: double-tap the back of your iPhone, and 3 replies drop in from the top">
 
 **[Dubtap](https://github.com/hotcoffeeshake/dubtap)** takes the ideas behind this skill and puts them one gesture away.
 
@@ -34,10 +31,6 @@
 **No keyboard to install. No app switching. No copy-pasting into ChatGPT.**
 
 **Coming soon to the App Store.** [Get notified at launch →](https://github.com/hotcoffeeshake/dubtap#get-notified-at-launch)
-
-</td>
-</tr>
-</table>
 
 ---
 

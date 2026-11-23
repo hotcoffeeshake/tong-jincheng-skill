@@ -1,6 +1,11 @@
+<p align="center"><a href="./README.md"><b>简体中文</b></a> · <a href="./README.en.md">English</a></p>
+
 <div align="center">
 
 # 童锦程.skill
+
+**童锦程 Skill · tongjincheng skill · Tong Jincheng Skill**<br>
+AI 恋爱军师 / 情感分析 Skill：怎么回女生消息、她是不是喜欢我、怎么追女生、聊天没话题怎么办
 
 > *「真诚才是最高级的套路。真诚你不一定会得到爱，但是你不真诚，你一定会失去爱。」*
 
@@ -52,9 +57,29 @@
 9个一手视频字幕（直播合集+约会vlog+搭讪解析），约20万字原始素材。<br>
 不是复读语录，是用他看世界的方式帮你分析问题。
 
-[看效果](#效果示例) · [安装](#安装) · [他蒸馏了什么](#他蒸馏了什么) · [诚实边界](#诚实边界)
+[看效果](#效果示例) · [能帮你解决什么](#能帮你解决什么) · [安装](#安装) · [他蒸馏了什么](#他蒸馏了什么) · [诚实边界](#诚实边界)
+
+<br>
+
+> 🇺🇸 **English speakers:** read the [English README](./README.en.md). The English iPhone app **[Dubtap](https://github.com/hotcoffeeshake/dubtap)** is coming soon: double-tap the back of your iPhone in any chat, get 3 replies. No keyboard to install.
 
 </div>
+
+---
+
+## 能帮你解决什么
+
+装上童锦程 Skill 后，直接把你的处境丢给它。最常见的几类问题：
+
+| 你在搜的问题 | 童锦程怎么看 |
+|---|---|
+| **女生回「哈哈」「嗯」「哦」怎么回** | 先判断她是敷衍还是在等你接话，再给能直接发的下一句 |
+| **她是不是喜欢我 / 忽冷忽热什么意思** | 「如果你不确定她喜不喜欢你，那她就是不喜欢你」 |
+| **怎么追女生 / 暗恋怎么开口** | 吸引力大于讨好；给她一个能说服自己的台阶 |
+| **要不要测试对象** | 人性经不起考验，直接说出你的需求 |
+| **忙事业没时间陪对象** | 没有平衡只有取舍，但要给对方确定的时间和承诺 |
+
+一个问题一页的完整解答在 [r2i84a.chat/answers](https://r2i84a.chat/answers?utm_source=github&utm_medium=readme&utm_campaign=tong-skill)。
 
 ---
 
